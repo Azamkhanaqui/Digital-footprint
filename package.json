@@ -1,0 +1,10 @@
+{
+  "name": "digital-footprint-score-app",
+  "version": "1.0.0",
+  "description": "Web app to calculate a digital footprint score",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
