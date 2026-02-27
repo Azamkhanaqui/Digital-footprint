@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Footprint Score</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Digital Footprint Score</h1>
+      <p class="subtext">Estimate how exposed an email or username is on public internet signals.</p>
+
+      <form id="footprint-form" class="card">
+        <label for="identifier">Email or Username</label>
+        <input id="identifier" name="identifier" type="text" placeholder="e.g. jane.doe@example.com or janedoe" required />
+        <button type="submit">Check Digital Footprint</button>
+      </form>
+
+      <section id="loading" class="card hidden">Analyzing signals… please wait.</section>
+      <section id="error" class="card error hidden"></section>
+      <section id="results" class="card hidden"></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
